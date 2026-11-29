@@ -1,0 +1,5 @@
+/target/
+/work/
+*.svg
+.DS_Store
+

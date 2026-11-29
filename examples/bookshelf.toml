@@ -1,0 +1,30 @@
+units = "mm"
+kerf = 3.2
+end_trim = 5
+min_reusable = 250
+
+[[stock]]
+label = "pine-2400"
+length = 2400
+quantity = 4
+
+[[stock]]
+label = "pine-1800"
+length = 1800
+quantity = 2
+
+[[parts]]
+label = "upright"
+length = 920
+quantity = 4
+
+[[parts]]
+label = "shelf"
+length = 760
+quantity = 5
+
+[[parts]]
+label = "toe-kick"
+length = 710
+quantity = 1
+
